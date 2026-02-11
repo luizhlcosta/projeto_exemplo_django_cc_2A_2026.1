@@ -1,0 +1,1 @@
+# projeto_exemplo_django_cc_2A_2026.1
